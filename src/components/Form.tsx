@@ -15,22 +15,24 @@ export function Form() {
       </div>
 
       <div className="grid grid-cols-1 gap-2">
-        <label className="font-bold" htmlFor="">
+        <label className="font-bold" htmlFor="name">
           Actividad:
         </label>
         <input
           className="border border-slate-300 rounded-lg p-2 w-full"
           type="text"
+          id="name"
         />
       </div>
 
       <div className="grid grid-cols-1 gap-2">
-        <label className="font-bold" htmlFor="">
+        <label className="font-bold" htmlFor="calories">
           Calorías:
         </label>
         <input
           className="border border-slate-300 rounded-lg p-2 w-full"
           type="text"
+          id="calories"
         />
       </div>
 
